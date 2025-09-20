@@ -1,0 +1,23 @@
+{
+  "name": "afformed-assesment",
+  "version": "1.0.0",
+  "description": "this is for assessment",
+  "homepage": "https://github.com/abhashkrpandey/220102581#readme",
+  "bugs": {
+    "url": "https://github.com/abhashkrpandey/220102581/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhashkrpandey/220102581.git"
+  },
+  "license": "ISC",
+  "author": "Abhash Kumar Pandey",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
