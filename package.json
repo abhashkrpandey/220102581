@@ -1,5 +1,5 @@
 {
-  "name": "afformed-assesment",
+  "name": "assesment",
   "version": "1.0.0",
   "description": "this is for assessment",
   "homepage": "https://github.com/abhashkrpandey/220102581#readme",
@@ -18,6 +18,9 @@
     "start": "nodemon index.js"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "axios": "^1.12.2",
+    "date-fns": "^4.1.0",
+    "express": "^5.1.0",
+    "nanoid": "^5.1.5"
   }
 }
